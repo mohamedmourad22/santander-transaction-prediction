@@ -4,7 +4,7 @@
 
 This project implements an advanced end-to-end machine learning pipeline for binary classification on the Santander dataset. The goal is to predict target labels using engineered features and advanced ensemble modeling techniques.
 
-The system is designed to improve predictive performance through feature engineering, pseudo-labeling, and multiple ensemble strategies including blending and stacking.
+The system improves predictive performance through feature engineering, pseudo-labeling, and multiple ensemble strategies, including blending and stacking.
 
 \---
 
@@ -129,5 +129,3 @@ data/raw/
 ## Author
 
 Mohamed Mourad Abdellattif
-AI Engineer
-
